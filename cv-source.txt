@@ -1,0 +1,650 @@
+Curriculum Vitae 
+Personal Information: 
+ 
+ 
+ 
+Name Islam Tharwat Abdel Halim 
+Address 17 Ramsis Ext St, Nasr City, Cairo, Egypt 
+Email islamhalim@yahoo.com; ihalim@nu.edu.eg; islamhalim@ieee.org 
+Nationality Egyptian 
+Mobile +2 01001146444 Phone +2 02 20810513 
+Summary: 
+I received my B.Sc.,  M.Sc., and Ph.D. degrees in Computer Engineering from the Faculty of 
+Engineering, Ain Shams University, Cairo, Egypt. My Ph.D.  thesis was granted the best thesis award in the 
+Computer and Systems Engineering Department, Ain  Shams University. I am currently working as an 
+Assistant Professor in the School of Information Technology and Computer Science (ITSC), Nile 
+University, Egypt. I have authored several research articles in  various refereed conferences and journals, 
+including IEEE Intelligent Transportation Systems Magazine, Computer Networks (Elsevier), and Wireless 
+Networks (Springer). My publications receive good scientific attention (Till August 2025: Total citations = 
+334 and H-index = 9 in Google Scholar; Total  citations = 197 and H-index = 8 in Scopus). My current 
+research interests include  Artificial Intelligence, Cybersecurity,  Internet of Things (IoT) , Cloud/Fog/Edge 
+computing, mobile and wireless networks with emphasis  on security and performance evaluation in 
+vehicular communication, and 5G networks. 
+Besides, I am a senior IEEE member a nd experienced in organizing IEEE international conferences. I 
+founded and co -chaired the International Mobile, Intelligent, and Ubiquities Computing Conference 
+(MIUCC 2021)  at Misr International University as well as the International Conference of Sustai nable 
+Multidisciplinary Advanced Research Trends (SMART 2024) at Nile University . I am an active member in 
+the IEEE Computer Society, and I am currently appointed as Region 8 Coordinator (Europe, Middle East, 
+and Africa) as well as Chair of the Awareness and Customer Advocacy Subcommittee in the Distinguished 
+Visitor Program (DVP), IEEE Computer Society.  I am also the founder and chair of the IEEE Egypt 
+Consultants Network and the vice-chair of the ACM Cairo chapter. 
+Furthermore, I have held network and security engineering positions over the past twenty years in both 
+governmental and private sectors. I have also received several international certifications from top-ranked 
+IT vendors worldwide such as Cisco, VMware, Microsoft, Dell, IBM, and ITIL. I delivered and participated 
+in several national, complex, and multi-millions of dollars ICT projects. 
+On the other hand, I am creative, inventive thinker, patient, flexible, reliable, knowledgeable,  focused, 
+who seeks challenges and committed to continuous improvement. Also, I am a motivated team worker who 
+consistently aims to exceed my goals. Furthermore, I have excellent communication and presentation 
+skills. 
+Thank you for considering my application.  
+-- 
+Islam Tharwat Abdel Halim  
+Ph.D., Computer Engineering & Systems Department, Ain Shams University 
+Assistant Professor, School of Information Technology and Computer Science, Nile University (NU) 
+IEEE Computer Society Region 8 Coordinator (Europe, Middle East, and Africa) 
+Chair, Awareness and Customer Advocacy (ACA) Committee,  
+Distinguished Visitor Program (DVP), IEEE Computer Society 
+Chair, IEEE Egypt Consultants Network 
+Vice-Chair, ACM Cairo Chapter 
+Mob: +2 01001146444 
+E-Mail: ihalim@nu.edu.eg ; islamhalim@ieee.org 
+ 
+ 
+ 
+
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 2/11 
+ 
+Qualifications: 
+1) Education: 
+ 
+ 
+2019 
+Ph.D. in Computer Engineering 
+The thesis is granted the best thesis award in the Computer and Systems  
+Engineering Department, Ain Shams University, Cairo, Egypt. 
+ Ph.D. Title “Prediction-based Clustering Scheme for Vehicular Ad-hoc Networks” 
+2011 M.Sc. in Computer Engineering Faculty of Engineering, Ain Shams University, Cairo, Egypt. 
+ M.Sc. Title “Agent-Based Trusted Routing Protocols for Wireless Ad-hoc and Sensor Networks” 
+2004 B.Sc. in Computer and System Engineering Faculty of Engineering, Ain Shams University, Cairo, Egypt. 
+2) Publications: 
+- Books 
+1 
+Ahmed Radwan, Salwa Abd -El-Hafiz, Islam Tharwat Abdel Halim , Yuhong Liu, and Meikang Qiu , 
+"Advanced Research Trends in Sustainable Solutions, Policy, and Governance ," IGI Global, ISBN13: 
+9798369371176,2025, https://www.igi-global.com/book/advanced-research-trends-sustainable-solutions/346981  
+- Journal Articles 
+1 
+MS Farghaly, HK Aslan, Islam Tharwat Abdel Halim, “A Hybrid Human-AI Model for Enhanced Automated 
+Vulnerability Scoring in Modern Vehicle Sensor Systems,” Future Internet, vol.17, no. 8, pp. 339-363, 2025. 
+https://doi.org/10.3390/fi17080339   
+2 
+SM Nour, RS Shehab, SA Said, Islam Tharwat Abdel Halim, “Harnessing the Power of an Integrated Artificial 
+Intelligence Model for Enhancing Reliable and Efficient Dental Healthcare Systems,” Applied System 
+Innovation, vol.8, no. 1, pp. 7-34, 2025. https://doi.org/10.3390/asi8010007  
+3 
+Ibrahim Ramadan Abdelhamid, Islam Tharwat Abdel Halim , Ibrahim Abdelmoniem Ibrahim, Abd El -Majeed 
+Amin Ali, “Redefining Governmental Services Through Blockchain and Smart Contracts,” Mathematical 
+Modelling of Engineering Problems, vol.10, no. 5, pp. 1515-1528, 2023. https://doi.org/10.18280/mmep.100503  
+4 
+I. T. Abdel -Halim and H. M. A. Fahmy, "Toward efficient vehicular -based virtual network infrastructure for 
+smart cities," in Engineering Science and Technology, an International Journal, vol. 44, no. 1, p p. 101456, 
+August 2023, https://doi.org/10.1016/j.jestch.2023.101456   
+5 
+Ahmed Mohsen Yassin, Heba Kamal Aslan, , I. T. Abdel -Halim, “Smart Automotive Diagnostic and 
+Performance Analysis Using Blockchain Technology,” Journal of Sensor and Actuator Networks, vol.12, no. 2, 
+pp. 32, 2023. https://doi.org/10.3390/jsan12020032  
+6 
+Ibrahim Ramadan Abdelhamid, I. T. Abdel-Halim, Abd El -Majeed Amin Ali, Ibrahim Abdelmoniem Ibrahim, 
+“A survey on blockchain for intelligent governmental applications,” Indonesian Journal of Electrical 
+Engineering and Computer Science, vol.31, no. 1, pp. 501 -5013, 2023. 
+http://doi.org/10.11591/ijeecs.v31.i1.pp501-513  
+7 
+AA Hamza, I. T. Abdel -Halim, MA Sobh, AM Bahaa -Eldin, “HSAS -MD Analyzer: A Hybrid Security 
+Analysis System Using Model -Checking Technique and Deep Learning for Malware Detection in IoT Apps,” 
+Sensors, vol.22, no. 3, pp. 1079, 2022. https://doi.org/10.3390/s22031079 
+8 
+I. T. Abdel-Halim and H. M. A. Fahmy, "Mobility Prediction in Vehicular Ad -Hoc Networks: Prediction Aims, 
+Techniques, Use Cases, and Research Challenges," in IEEE Intelligent Transportation Systems Magazine, vol. 
+13, no. 2, pp. 105-126, Summer 2021, https://doi.org/10.1109/MITS.2018.2889708  
+9 
+I. T. Abdel -Halim, H. M. A. Fahmy, and Ayman M.B Eldin, “Mobility Prediction -based Efficient Clustering  
+Scheme for Connected and Automated Vehicles in VANETs,” Computer Networks, vol. 150. Elsevier B.V., pp.  
+217–233, 2019. https://doi.org/10.1016/j.comnet.2018.12.016 
+10 
+I. T. Abdel-Halim and H. M. A. Fahmy, “Prediction-based protocols for vehicular Ad Hoc Networks: Survey and 
+taxonomy,” Computer Networks, vol. 130. Elsevier B.V., pp. 34–50, 2018. 
+https://doi.org/10.1016/j.comnet.2017.10.009 
+11 
+I. T. Abdel-Halim, H. M. A. Fahmy, and Ayman M.B Eldin, “Agent -based trusted on-demand routing protocol 
+for mobile ad-hoc networks,” Wireless Networks, vol. 21, no. 2. Springer, pp. 467–483, 2015. 
+https://doi.org/10.1007/s11276-014-0793-z 
+12 
+Alyaa A. Hamza, I. T. Abdel -Halim, Mohamed A.Sobh, and Ayman M.B Eldin, “A survey and taxonomy of  
+program analysis for IoT platforms,” Ain Shams Engineering Journal, In press, Corrected Proof, 2021. 
+https://doi.org/10.1016/j.asej.2021.03.026 
+13 
+Nour Ahmed Ghoniem, Samiha Hesham, Sandra Fares, Mariam Hesham, Lobna Shaheen and I. T. Abdel-Halim, 
+“Intelligent Surveillance Systems for Smart Cities: A Systematic Literature Review,” Smart Systems: 
+Innovations in Computing. Smart Innovation, Systems and Technologies, vol 235. Springer, Singapore, pp. 135 -
+147, 2022. https://doi.org/10.1007/978-981-16-2877-1_14 
+ 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 3/11 
+ 
+ 
+- Conference Articles 
+1 
+Adham Abdelmoghni Misallam, Donia Ahmed Abdelaziz, Eman Abdallah Aweny, Gannat Elsayed Sharafelden, I. T. Abdel-Halim, 
+Mahmoud Kamal Rayan, " Machine Learning in Windows Malware Detection," 2024 International Mobile, Intelligent, and Ubiquitous 
+Computing Conference (MIUCC), Cairo, Egypt, November 13-14, 2024. 10.1109/MIUCC62295.2024.10783639  
+2 
+MA Sorour, YA Marey, I. T. Abdel-Halim, MM Kasem, " Statistical Investigation of Scientific Journals Impact Factors in Relation to 
+Benford's Law," 2024 6th Novel Intelligent and Leading Emerging Sciences Conference (NILES), Cairo, Egypt, October 19-22, 2024. 
+10.1109/NILES63360.2024.10753145 
+3 
+I. T. Abdel-Halim and , Heba Aslan, and Ahmed El Baz, "Systematic Review of Network Slicing Resource Management in 5G," 7th EAI 
+International Conference on Robotic Sensor Networks (EAI ROSENET 2023), Istanbul, Turkey, December 15-16, 2023. 
+https://link.springer.com/book/9783031644948  
+4 
+I. T. Abdel-Halim, and H. M. A. Fahmy “Research Trends, Challenges, and Future Directions in Vehicular Networks,” 2023 20th 
+ACS/IEEE International Conference on Computer Systems and Applications (AICCSA), Giza, Egypt, December 4-7, 2023. 
+https://doi.org/10.1109/AICCSA59173.2023.10479290 
+5 
+Ahmed Taha Ameen, Ahmed M Fouad, Emil Mourad Matta, Rawan Abdelkhalek Elkhishen, Shorouk Abdelfattah Alalem, Aya Mohamed 
+Safan, and I. T. Abdel-Halim, “Comparison of Parallel and Serial Execution of Shortest Path Algorithms,” 2023 International Conference on 
+Computational Intelligence and Knowledge Economy (ICCIKE), Dubai, UAE, March 09-10, 2023. 
+https://ieeexplore.ieee.org/document/10131705 
+6 
+I. T. Abdel-Halim and Hassan M Zayan “Evaluating the Performance of Lightweight Block Ciphers for Resource-Constrained IoT 
+Devices,” 4th Novel Intelligent and Leading Emerging Sciences Conference (NILES), Cairo, Egypt, October 20-22, 2022. 
+https://ieeexplore.ieee.org/abstract/document/9942373  
+7 
+Eslam Samy Hosney, I. T. Abdel-Halim, and Ahmed H.Yousef “An Artificial Intelligence Approach for Deploying Zero Trust Architecture 
+(ZTA),” 5th International Conference on Computing and Informatics (ICCI), Cairo, Egypt, March 9-10, 2022. 
+https://ieeexplore.ieee.org/abstract/document/9756117 
+8 
+Mohamed El Ghamry, I. T. Abdel-Halim, and Ayman M.B Eldin “Secular: A Decentralized Blockchain-based Data Privacy-preserving 
+Model Training Platform,” International Mobile, Intelligent, and Ubiquities Computing Conference (MIUCC 2021), Cairo, Egypt, May 26-
+27, 2021. https://ieeexplore.ieee.org/abstract/document/9447654 
+9 
+Sandra Fares, Nour Ahmed Ghoniem, Samiha Hesham, Mariam Hesham, Lobna Shaheen and I. T. Abdel-Halim, “Edge/Fog-based 
+Architecture Design for Intelligent Surveillance Systems in Smart Cities: A Software Perspective,” International Mobile, Intelligent, and 
+Ubiquities Computing Conference (MIUCC 2021), Cairo,  Egypt, May 26-27, 2021. 
+https://ieeexplore.ieee.org/abstract/document/9447632   
+10 
+Mohamed Nasser, Zeyad Khaled, I. T. Abdel -Halim, and Ayman M.B Eldin, “Synchronization in  Parallel Programming Models for 
+Heterogeneous Many-Cores,” IEEE 6th International Conference on Parallel, Distributed and Grid Computing(PDGC20), Waknaghat, India, 
+November 6-8, 2020. https://ieeexplore.ieee.org/abstract/document/9315797  
+11 
+I. T. Abdel-Halim, H. M. A. Fahmy, Ayman M.B Eldin, and Mohamed H. El-Shafey, “Agent-Based Trusted On- Demand Routing Protocol 
+for Mobile Ad Hoc Networks,” IEEE 4 th International Conference on Network and  System Security, Melbourne, Australia, September 1-3, 
+2010. https://doi.org/10.1109/NSS.2010.53 
+ 
+3) Certifications and Training Courses: 
+ 
+Security 
+Certified Information Systems Security Professional (CISSP) 
+Cisco Certified Security Professional (CCSP) 
+FORTINET Network Security (NSE2) 
+Assessing Network Vulnerabilities and Deploying IDS 
+Palo Alto FIREWALL 7.1: INSTALL, CONFIGURE, AND MANAGE (EDU-201) 
+Cisco Certified Network Associate Security (CCNA Security) 
+Implementing Cisco Edge Network Security Solutions (SENSS) 
+Securing Networks with Cisco Routers and Switches (SNRS) 
+Securing Networks with PIX and ASA (SNPA) 
+Implementing Cisco Intrusion Prevention System (IPS) 
+Networking 
+Cisco Certified Network Professional (CCNP) 
+Cisco Certified Network Associate (CCNA) 
+Implementing Cisco Data Center Unified Fabric (DCUFI) 
+Introducing Cisco Data Center Networking (DCICN) 
+Huawei Certified Network Engineer (HCNE) 
+Huawei Certified Senior Engineer (HCSE) 
+Cloud & Virtualization 
+VMware vSphere: Install, Configure, Manage [V6] 
+Server Virtualization with Windows Server Hyper-V and System Center 
+Monitoring and Operating a Private Cloud (20246C) 
+Configuring and Deployment a Private Cloud with System Center 2012 
+Monitoring and Operating Private Cloud with System Center 2012 
+ 
+ 
+ 
+System & Infrastructure 
+MCSA: Cloud Platform Microsoft Certified Solutions Associate 
+MCSA: Windows Server 2012 
+Implementing Cisco Data Center Unified Computing (DCUCI) 
+Introducing Cisco Data Center Technologies (DCICT) 
+Administering System Center 2012 Configuration manager (10747) 
+Core Solutions of Microsoft Exchange Server 2013 (20341) 
+Introduction to Storage Area Network (SANs) 
+Designing & Implementing Storage Area Network (SANs) 
+Management Business Analysis Essentials ITIL Foundation V3 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 4/11 
+ 
+Academic Service and Affiliations 
+1) Research Impact (August 2025): 
+ Scopus: Total Citations: 197, h-index: 8  
+https://www.scopus.com/authid/detail.uri?authorId=57195449218 
+ Google Scholar: Total Citations: 334, h-index:9 
+https://scholar.google.com.eg/citations?user=a3dOaJUAAAAJ&hl=en 
+2) Thesis Supervisions: 
+ Alyaa Abdou Hamza, “Trust Coding for Internet of Things”, Ph.D. thesis in Computer Engineering, Faculty of 
+Engineering, Ain Shams University, Egypt (2019). 
+ Ibrahim Mohamed Ramadan, “The Symbiotic Relationship between Technology and Humanity”, M.Sc. thesis in 
+Computer Science, Faculty of Computer Science, Minia University, Egypt (2020). 
+ Mina Mourice Mohareb, “A Blockchain-based Security Mechansim for Vehicular Networks”,  M.Sc. thesis in Computer 
+Engineering, Faculty of Engineering, Ain Shams University, Egypt (2021). 
+ Ahmed El Baz, “AI -powered Network Slicing in 5G Mobile Networks”,  M.Sc. thesis in Informatics, School of 
+Information Technology and Computer Science, Nile University, Egypt (2022). 
+ Ahmed Yassine, “ Intelligent Automotive diagnostic and Performance analysis using blockchain technology ”, M.Sc. 
+thesis in Informatics, School of Information Technology and Computer Science, Nile University, Egypt (2022). 
+ Mahmoud Abo Elinien, “Artificial Intelligence in Cybersecurity”, M.Sc. thesis in Informatics, School of Information 
+Technology and Computer Science, Nile University, Egypt (2023). 
+ Dareen Mohamed Kamal, “DETECTING DISTRIBUTED DENIAL OF SERVICE ATTACKS USING MACHINE 
+LEARNING, Egypt (2024). 
+ Mohamed Sayed Farghaly, “A Hybrid Human-AI Model for Enhanced Automated Vulnerability Scoring in Modern 
+Vehicle Sensor Systems”, M.Sc. thesis in Informatics, School of Information Technology and Computer Science, Nile 
+University, Egypt (2025). 
+ Mohamed Aly Mohamed Khalil, “Machine Learning (ML) and Deep Learning (DL) Approaches for Cybersecurity: 
+Efficient Network Intrusion Detection Systems (IDS) via Principal Component Analysis PCA-Based Feature 
+Transformation”, Ph.D. thesis Computer Science Department, Faculty of Computers and Artificial Intelligence, Fayoum 
+University, Egypt (2025). 
+3) Invited Talks and Presentations: 
+ “IEEE CS Mission Enablement Strategy” presented at the IEEE Computer Society Board of Governance Meeting, on May 
+27, Tokyo, Japan. 
+ “IEEE Computer Society Region 8 Success Stories and Obstacles” presented at the IEEE Computer Society Global 
+Chapter Leaders’ Summit, on June 15, 2024, Santa Clara, California, USA. 
+ “Connecting the dots and finding the bigger picture” presented at All India Computer Society Student and Youth Congress 
+2023, on October 21, 2023, Kerala, India. 
+ “Green Cloud Computing,” presented at ALECSO Workshop, on March 1 5, 2022, Cairo, Egypt. 
+ “Overview of Zero Trust Architectures,” presented at the International Conferences on Information Systems and Emerging 
+Technologies (ICISET), on November 25, 2022, Windhoek, Namibia.  
+ “Cloud Computing: A Fundamental Technology for Digital Transformation,” presented at the International Conference 
+on Data Science, Machine Learning and Artificial Intelligenec (DSMLAI), on August 11, 2021, Windhoek, Namibia. 
+ “Digital Transformation: Challenges and Opportunities,” presented at Ministry of Finance, on March 30-31, 2021, Cairo, 
+Egypt. 
+ “Future Job and Career Trends in Information Technology Post COVID-19,” presented at Faculty of Computer Sciene, 
+Minia University, on August 23, 2020, Cairo, Egypt. 
+ “Systematic Literature Review,” presented at Faculty of Computer Science, Misr International University, on February 
+24, 2020, Cairo, Egypt. 
+ “Digital by Default: A Guide to Transforming Government,” presented at Ministry of Finance, on July 7, 2019, Cairo, 
+Egypt. 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 5/11 
+ 
+ 
+4) Research and Teaching Interests: 
+ Artificial Intelligence 
+ Vehicular Communication, and 5G Networks 
+ Computer and Network Security 
+ IoT, Cloud/Fog/Edge Computing 
+ Parallel Programming 
+ Computer Architecture 
+ Operating Systems 
+ Web and Mobile Programming 
+5) Member of Professional / Technical Committees: 
+ Program Chair, International Conference of Sustainable Multidisciplinary Advanced Research Trends (SMART 
+2024), 7-9 July 2024, Giza, Cairo, https://smart.nu.edu.eg/  
+ Program Chair, 4th International Conference On Emerging Trends In Networks And Computer Communications 
+(ETNCC), 23-25 July 2024. Windhoek, Namibia, https://etncc.nust.na/committees  
+ Program Chair, 3rd International Conference On Emerging Trends In Networks And Computer 
+Communications (ETNCC), 16-18 August 2023Windhoek, Namibia, https://etncc.nust.na/committees  
+ Awards Chair, 5th Novel Intelligent and Leading Emerging Sciences International Conference (NILES2022), 
+21-23 October, Cairo, Egypt, https://www.nilesconf.org/  
+ Publicity Chair, 11th International Conference on Model and Data Engineering (MEDI2022), 21-24 OF NOV 
+2022, Cairo, Egypt, https://www.medi22.org/committeees 
+ Tutorial Chair, 4th Novel Intelligent and Leading Emerging Sciences International Conference (NILES2022), 
+22-24 October, Cairo, Egypt, https://www.nilesconf.org/ 
+ TPC of the 8th International Conference on Signal, Image Processing and Embedded Systems (SIGEM 2022), 
+November 19 ~ 20, 2022, Zurich, Switzerland, https://www.csea2022.org/sigem/committee 
+ TPC of the 3rd International Conference on Artificial Intelligence and Machine Learning (CAIML 2022), 
+Toronto, Canada, July 23~24, 2022, https://www.itcse2022.org/caiml/committee 
+ R10 CS Mega DVP Program,7th May- 16th June, IEEE Computer Society Region-10 
+https://asiapacific.computer.org/r10-cs-mega-dvp-program/ 
+ Session Co-Chair, SU3: Machine Learning, the 3rd  (NILES 2021), Cairo, Egypt, conference booklet 
+ TPC member of 11th International Conference on Digital Image Processing and Pattern Recognition (DPPR 
+2021), November 27-28, 2021, Dubai, UAE. 
+ Founder and Co-Chair of the 2021 International Mobile, Intelligent, and Ubiquitous Computing Conference 
+(MIUCC 2021), May 26-27, Cairo, Egypt 
+ TPC member of the 8th International Conference of Security, Privacy and Trust Management (SPTM 2020), 
+June 13-14, 2020, Helsinki, Finland. 
+ TPC member of the5th International Conference on Electronic Engineering and Computer Science 
+(ICEECS2020), May 27-29, Hangzhou, China. 
+ Reviewer of the 6th International Conference on Electrical Engineering and Information Engineering 
+(ICEEIE2020), to be held in November 26-28, 2020, Xi'an, China. 
+ TPC member of the 8th International Conference on Computational Science and Engineering (CSE 2020), to 
+be held in December 12-13, 2020, Dubai, UAE. 
+6) Editor and Reviewer of Journals: 
+ International Journal of Computer Science and Security (IJCSS), 
+https://www.cscjournals.org/journals/IJCSS/editorial-board.php 
+ International Journal of Computing and Digital Systems (IJCDS) 
+ IEEE Access 
+ IEEE Transactions on Vehicular Technology. 
+ International Journal of Wireless Information Networks, Springer. 
+ Indonesian Journal of Electrical Engineering and Computer Science. 
+ Recent Patents on Computer Science. 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 6/11 
+ 
+Sep. 2021 – Till Now: School of Information Technology and Computer Science (ITSC), 
+Nile University (NU)  
+Job Title: Assistant Professor (Full Time) 
+Sep. 2019 – Jan. 2020: Faculty of Engineering, Badr University in Cairo (BUC) 
+Job Title: Assistant Professor (Full Time) 
+Teaching Experiences: 
+Job Responsibilities: 
+ Prepare and deliver regular lectures for students within an established curriculum Computer Science 
+related course, including Introduction to Parallel Computing, Cloud Computing and Networking, Digital 
+Logic Design, Computer Architecture, Design and Analysis of Algorithms, and Project Management.
+ Work as a Vice-chair for the professional IT vendors academies including Huawei, Fortinet, Amazon, 
+and Red hat.
+ Work as a member of the Digital Transformation Committee for Nile University.
+ Work as a member of the Quality Assurance Unit (QAU).
+ Conduct research and development of novel technologies for the Center of Informatics Science (CIS).
+ Participate in preparing research proposals to attract grants to the university.
+ Supervise Undergraduate and Postgraduate students. 
+ Conduct tutorial sessions, seminars and laboratory classes (where relevant).
+ Prepare and mark student assignments, essays, exams and provide one-on-one feedback on 
+academic performance where necessary.
+ Ensure content, methods of delivery, and learning materials meet the defined learning objectives for 
+individual teaching sessions.
+
+ 
+Job Responsibilities: 
+ Prepare and deliver regular lectures for students within an established curriculum Computer 
+Engineering related courses, including Computer Networks and Parallel Programming.
+ Conduct tutorial sessions, seminars and laboratory classes (where relevant).
+ Prepare and mark student assignments, essays, exams and provide one-on-one feedback on academic 
+performance where necessary. 
+ Ensure content, methods of delivery, and learning materials meet the defined learning objectives for 
+individual teaching sessions. 
+ Found and participate as the conference secretary general of the International Mobile, Intelligent, and 
+Ubiquitous Computing Conference (MIUCC 2021). 
+ 
+Job Responsibilities: 
+ Deliver courses to the undergraduate students, including Parallel and Distributed Algorithms, Computer 
+and Network Security and Industrial Networks.
+Job Responsibilities: 
+ Prepare and deliver regular lectures for students within an established curriculum Computer  Engineering 
+related courses, including Logic Design, Computer Architecture, and Information Technology.
+ Conduct tutorial sessions, seminars and laboratory classes (where relevant).
+ Prepare and mark student assignments, essays, exams and provide one-on-one feedback on 
+academic performance where necessary.
+ Ensure content, methods of delivery, and learning materials meet the defined learning objectives for 
+individual teaching sessions.
+ Work as a member of the Quality Assurance Unit (QAU).
+Feb. 2020 – Aug 2021: Faculty of Computer Science, Misr International University(MIU) 
+Job Title: Assistant Professor (Full Time) 
+ 
+Job Title: Instructor of Computer and Network Subjects 
+Sep. 2020 – Till Now: Faculty of Engineering, Ain Shams University  
+Job Title: Assistant Professor (Part Time) 
+ 
+Job Title: Instructor of Computer and Network Subjects 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 7/11 
+ 
+Jan. 2017 – Jun. 2017: Faculty of Computer Science, Misr International University (MIU) 
+Job Title: Senior Teaching Assistant (Part Time) 
+Sep. 2013 – Jan. 2014: High Institute of Optics Technology 
+Job Title: Senior Teaching Assistant 
+Sep. 2005 – Jun. 2006: Thebes Higher Institute of Engineering 
+Job Title: Teaching Assistant 
+Sep. 2004 – Jun. 2005: New Cairo Academy for Science and Arts 
+Job Title: Teaching Assistant 
+ Develop and implement effective quality assurance procedures.
+ Ensure proper use of e-learning management system.
+ Participate in the examination and assessment committee.
+Job Responsibilities: 
+ Teach as a member of a teaching team within an established curriculum Computer Science related courses, 
+including Artificial Intelligent, Algorithms Analysis, and Computer Programming.
+ Ensure content, methods of delivery and learning materials meet the defined learning objectives for 
+individual teaching sessions.
+ Set and mark assignments as well as assessing the work and progress of students by reference to defined 
+criteria and provide constructive feedback to students.
+ Supervise the work of students, provide advice on study skills and help them with learning 
+problems.
+ 
+Job Responsibilities: 
+ Deliver technical courses to the postgraduate students, including CCNA, CCNP, Configuring and 
+Deployment a Private Cloud with Microsoft System Center 2012, and VMware vSphere: Install,  
+Configure, and Manage.
+Job Responsibilities: 
+ Teach as a member of a teaching team within an established curriculum Management Information Systems 
+related courses, including Information Systems Analysis & Design and Advanced Structural 
+Programming.
+ Supervise the work of students, provide advice on study skills and help them with learning problems.
+Job Responsibilities: 
+ Teach as a member of a teaching team within an established curriculum Physics and Mathematics 
+Engineering related courses, including Math, Physics, and Electronics.
+ Organize and manage an appropriate learning environment using teaching and learning objectives to plan 
+challenging lessons/work plans as appropriate, under agreed systems of supervision, to  ensure students 
+development, progress and attainment.
+ Review experiments beforehand, interact with student, and evaluate students' lab work.
+Job Responsibilities: 
+ Teach as a member of a teaching team within an established curriculum Computer Science related courses, 
+including Network Fundamentals, Network Security, Principle and Paradigms of Distributed Systems,  
+Fundamentals of Operating Systems and Artificial Intelligent.
+ Work with students one-on-one; learn about problems they are having with the course material.
+ Ensuring content, methods of delivery and learning materials meet the defined learning objectives for 
+individual teaching sessions.
+ Supervise the work of students, provide advice on study skills and help them with learning 
+problems.
+ Participate in the control duties.
+ The external coordinator of the alumni association. 
+Jan. 2016 – Sep. 2016: YAT Educational Academy 
+Job Title: Instructor of Computer and Network Subjects 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 8/11 
+ 
+Sep 2021 – Till now: Nile University – Digital Transformation Committee  
+Job Title: IT Consultant 
+Sep 2016 – Sep 2019: Ministry of Finance (MOF) - Minister’s Office  
+Job Title: Chief Information Security Officer 
+Professional Experiences: 
+1) Core Technical Skills 
+ Security
+VPNs (Site-to-Site, IPSec, Remote Access, SSL, WebVPN, DMVPN, ezVPN), Cryptography, AAA, 
+Radius, TACACS+,Access Lists, IOS  Firewall, IOS Security, 802.1x, Cisco IDS, Cisco IPS, Cisco  
+CSA, Cisco Secure ACS, Aruba Clearpass, Cisco PIX / ASA Firewalls, Cisco VPN Client,  Cisco 
+AnyConnect Client, Cisco CSM, Cisco NAC / CANAC, Cisco MARS, Paloalto, Fortinet and 
+Bluecoat Firewalls. 
+ Networking
+RIPv1, RIPv2, EIGRP, OSPF, IS-IS, BGPv4, GRE, MPLS, IPv6, Traffic Engineering, Policy Based 
+Routing PBR, Route Filtering, Redistribution and Summarization, Catalyst IOS based Switches VPC, 
+VSS, VTP, STP, MST, RSTP+, VLANs, Layer 3 Switches, Logical Ether Channels, and Transparent 
+Bridging. 
+ Cloud & Virtualization
+vSphere, Hyper-V 
+ System & Infrastructure
+Setup, Operation and Maintenance of WIN NT 4.0, WIN 2K8, WIN 2K12 Server. Microsoft 
+Client/Server: Active Directory, SQL, DHCP, DNS and Exchange, HP Openview, Netcool Omnibus, 
+Cisco NAM, Cisco Works Suite. 
+2) Professional and consulting activities 
+Job Responsibilities: 
+ Setting up the strategic goals, objectives for the Digital Transformation Processes at Nile 
+University, 
+ Defining and setting up the key relevant development projects, 
+ Follow-up on execution and development of all Digital Transformation projects and processes 
+executed by the IT department, 
+ Develop/upgrade IT department strategy and scope of work including: 
+ Developing NU IT department Vision, Mission and Core Values 
+ Developing IT budget 
+ Conduct SWOT analysis and strategic goals 
+ Determine the roadmap, KPIs and milestones that will lead to achieving the desired Vision & 
+defined goals 
+ Develop the IT department organizational design 
+ Draft & implement detailed execution plan that is governed by KPIs Followup on progress 
+ 
+Job Responsibilities: 
+ Develop, implement and monitor a strategic, comprehensive enterprise information security and 
+IT risk management program.
+ Ensure compliance with the changing laws and applicable regulations as well as provide better 
+understanding of compliance issues (ISO 27001, PCI , COBIT, GDPR, POPII, etc..)
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 9/11 
+ 
+ Ensure that disaster recovery and business continuity plans are in place and tested.
+ Provide leadership to the enterprise's information security organization.
+ Partner with business stakeholders across the ministry to raise awareness of risk management 
+concerns.
+ Partner with IT technology leaders, business partners, and service providers to determine, deploy, 
+and enforce standards.
+ Direct and approve the design of security systems.
+ Research trends, products, equipment, tests, etc. for recommending procedures and/or purchases.
+ Recommends equipment, supplies and materials for the purpose of acquiring required items and  
+completing jobs efficiently.
+ Participate in the rollout and implementation of several Governmental Mega projects such as MOF  
+DC and DR infrastructure, Treasury Single Account (TSA) in alliance with Central Bank of Egypt,  
+Government Financial Management Information System (GFMIS), the Egyptian Taxation 
+Authority Automation System,  and the Egyptian Customs Automation System and Single Window  
+Project for Trade across Boarders.
+
+ 
+Job Responsibilities: 
+ Designs network infrastructure (physical and virtual) for the purpose of ensuring effective and 
+efficient networking systems.
+ Deploy and manage proper design, operations, security, stability, and continuous improvements 
+for network services
+ Participate in writing various MOF related tenders such as GOV-CA DC infrastructure, 
+Automating MOF General Secretariat Sector, and Upgrading MOF Infrastructure Project.
+ Provide effective leadership, development, coaching, and guidance to MOF network infrastructure 
+team.
+ Implement and integrate of Vblock networking components, including Cisco Nexus devices and  
+UCS blade servers into.
+ Design, implement and troubleshoot NGFW devices including Palo Alto, Fortigate and Cisco  
+Firepower firewalls for basic network connectivity, fail over, Web-filter and Anti-Virus Services.
+ Configure, monitor, and troubleshoot the Cisco Nexus 9507 Core Switches, Cisco Catalyst 3850  
+Distribution Switches, and Cisco Catalyst 2960x Access Switches, Cisco ASR 1001 Routers for  
+basic network connectivity & fail over.
+ Configure Authentication, Authorization and Accounting (AAA) Service with Cisco Aruba Clear 
+pass.
+ Manage and troubleshoot ArcSight Enterprise Security Manager (ESM).
+ Deliver enterprise technology management leadership for hardware and software related to 
+provisioning, allocation and support of servers, storage and networks.
+ Create and maintain information security road map.
+ Plan and implement a security awareness program.
+ On-going assessment of the MOF's cyber security measures (e.g. firewalls, anti-virus software and 
+passwords, etc.), prioritization and hands-on implementation of initiatives to preserve the 
+availability, integrity and confidentiality of MOF information resources.
+Jan 2014 – Aug 2016: Ministry of Finance (MOF) - Minister’s Office 
+Job Title: Network and Information Security Manager 
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 10/11 
+ 
+Jul 2009 – Dec 2013: Ministry of Finance (MOF) - Minister’s Office 
+Job Title: Senior Network and Security Engineer 
+Sep 2005 – June 2009: Operational Unit for Development and Assistance 
+Job Title: Junior Network and Security Engineer 
+Job Responsibilities: 
+ Design and implement logical design models (L2/L3, spanning tree, VTP, VLANs, physical  
+cabling), network control protocols (QOS, PoE, NTP, DHCP), network management protocols 
+(CDP, FTP, TFTP, SNMP), and security protocols (SSH, AAA) for ensuring effective and  
+efficient networking systems.
+ Establishing the networking environment by designing system configuration, directing system  
+installation, defining, documenting and enforcing system standards.
+ Designing and Implementing High Availability with Load Balanced Solution for MOF Servers.
+ Manage a server infrastructure with machines running Windows Server 2008 R2 and 2012 R2
+ Administer VMware vSphere infrastructure and Hosted Guest Machines from Windows based  
+administration tools, such as the vSphere
+ Design and implement Microsoft System Center deployments
+ Maintain security, backup, and redundancy strategies.
+ Install, deploy, support the hypervisor i.e. vSphere 4.x.
+ Prepares written materials (e.g. procedures, system level documentation, reports, memos, letters, 
+etc.) for the purpose of documenting activities, providing written reference.
+ Responds to inquiries from a variety of sources (e.g. staff, administrators, outside vendors and 
+service providers, etc.) for the purpose of providing technical assistance and support.
+ Trains other District staff (primarily within the technology area) for the purpose of ensuring their 
+ability to use new/ existing systems and application software.
+Job Responsibilities: 
+ Support, maintenance, upgrades, new installations and troubleshooting on the LAN Equipment 
+(Cisco 2950 edge switches, Cisco 4507 Core switches and Cisco 6513 Core switches);
+ Support, maintenance, upgrades, new installations and troubleshooting on the WAN Equipment 
+(Cisco 2801 Integrated Services Router and Cisco 7606 router)
+ Configure and setup Cisco Firewalls, VPN Concentrators and Security appliances for access to 
+vital business applications;
+ Install server hardware and software infrastructure;
+ Configuring, monitoring & troubleshooting the Bluecoat SG 510-D
+ Installing, configuring & troubleshooting Cisco security manager (CSM) element security 
+management solution (CSMPR50-3.0-k9), and NAC Appliance (Cisco Clean Access) in-band and 
+out-of-band implementation options.
+ Installation, Administration for Hp Open View Network Node Manager (NNM) 7.5.
+
+
+
+
+
+Islam Tharwat Abdel Halim 
+Ph.D. in Computer Engineering 
+islamhalim@yahoo.com 
+Mobile: +2 01001146444 P a g e | 11/11 
+ 
+Personal Skills: 
+ Top-performing professional with proven presentation, negotiation, and closing abilities  
+achieved through 15 years progressive experience in technical, consultancy, and 
+management.
+ Significant achievements in the management of operational development, system architect, 
+and team building.
+ Extensive knowledge and experience in evaluating and administering cost and technical  
+proposals derived from a through comprehensive of contract management and negotiations 
+for fixed price commercial contracts.
+ An inspiring team leader and coach with a track record in identifying and developing talents 
+and empowering people while building organizational relationships.
+ Public speaking, Creative, Self-confident, self-motivator, good planner, cooperative, 
+challenging, and learning agility.
+Languages: 
+ Arabic: Native command spoken and written.
+ English: Excellent command spoken and written.
+References: 
+1- Prof. Dr. Hossam M. A. Fahmy 
+Title: Emeritus professor of computer engineering, Computers and Systems Engineering Department, Faculty 
+of Engineering, Ain Shams University, Cairo, Egypt. Prof. Fahmy served as Chair of the  Computer 
+Engineering & Systems Department, Faculty of Engineering, Ain Shams University, Cairo, Egypt from 2006– 
+2008, and from 2010–2012. 
+Email: hossam.fahmy@ieee.org  
+Professional Relationship: The main supervisor of my Ph.D. and M.Sc. degrees. 
+2- Prof. Dr. Ayman Mohammad Bahaa-Eldin 
+Title: Acting President of Elsewedy University of Technology , Cairo, Egypt.  Also, Prof. Ayman is a full  
+professor of computer engineering, Computer Engineering &  Systems Department,  Faculty of 
+Engineering, Ain Shams University, Cairo, Egypt 
+Email: ayman.bahaa@sut.edu.eg    
+Professional Relationship: Supervisor of my Ph.D. and M.Sc. degrees as well as past manager at MIU. 
+3- Prof. Dr. Ahmed Hassan 
+Title: Vice President for Academic Affairs at Egypt University of Informatics , Cairo, Egypt.  Also, Prof. 
+Ahmed is a full  professor of computer engineering, Computer Engineering &  Systems Department,  
+Faculty of Engineering, Ain Shams University, Cairo, Egypt 
+Email: ahmed.yousef@eui.edu.eg   
+Professional Relationship: Past manager at NU. 
+4- Gen. Atef El Feky  
+Title: Deputy Minister of Finance for Information Technology, Cairo, Egypt. 
+Email: afeky@mof.gov.eg  
+Professional Relationship: Former manager. 
+5- Prof. Dr. George Proeller 
+Title: Chair of the IEEE Computer Society Distinguished Visitor Program (DVP) 
+Email: gjproeller@ieee.org  
+Professional Relationship: Current Manager at IEEE. 
+6- Prof. Dr. Joel J. P. C. Rodrigues 
+Title: Professor at the University of Beira Interior (UBI), Covilhã, Portugal, and at the National 
+Institute of Telecommunications (Inatel), Brazil. 
+Email: joeljr@ieee.org 
+Professional Relationship: External examiner of my Ph.D. thesis. 
